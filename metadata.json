@@ -1,0 +1,7 @@
+{
+  "name": "UX Insight Pro",
+  "description": "A comprehensive UX/UI auditing tool that provides actionable feedback on usability, visual design, accessibility, and responsiveness using advanced multimodal analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
